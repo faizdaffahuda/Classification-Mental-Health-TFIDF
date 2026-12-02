@@ -11,7 +11,6 @@ Proyek klasifikasi teks status kesehatan mental (**Responsi Praktikum Matematika
   3. *Pembagian data* (`80%` *training* = 793 data, `20%` *testing* = 199 data dengan `stratify`) dan vektorisasi `TfidfVectorizer`.
   4. *Klasifikasi & evaluasi* menggunakan *Accuracy*, *Precision*, *Recall*, dan *F1-Score* (*weighted*).
 
-**Ringkasan Analisis:** **Logistic Regression** mencatat performa terbaik pada data uji, diikuti oleh **Random Forest** yang lebih stabil dibanding **Decision Tree** tunggal pada fitur teks yang *sparse*. Kelas `Normal` cenderung lebih singkat dan lebih mudah dikenali, sementara kekeliruan terbanyak terjadi antara `Depression` dan `Suicidal`.
 
 ## Cara Menjalankan
 1. Buka file *notebook* (`.ipynb`) di **Google Colab** atau lingkungan Jupyter/VS Code.
