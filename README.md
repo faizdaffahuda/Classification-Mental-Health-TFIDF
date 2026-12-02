@@ -1,7 +1,7 @@
 # Classification-Mental-Health-TFIDF
 Faiz Daffa Huda (2401024140181) Responsi Praktikum Matematika Komputasi 3
 
-Proyek klasifikasi teks status kesehatan mental (**Responsi Praktikum Matematika Komputasi 3**) menggunakan representasi fitur **TF-IDF** dan model klasifikasi *supervised learning* menggunakan 3 metode (*Logistic Regression*, *Decision Tree*, dan *Random Forest*).
+Proyek klasifikasi teks status kesehatan mental (**Responsi Praktikum Matematika Komputasi 3**) menggunakan representasi fitur **TF-IDF** dan model klasifikasi *supervised learning* menggunakan tiga metode (*Logistic Regression*, *Decision Tree*, dan *Random Forest*).
 
 ## Ringkasan Dataset & Pipeline
 - **Dataset:** `mental_health_combined_test.csv` (992 data bersih, seimbang 248 sampel per kelas: `Anxiety`, `Depression`, `Normal`, `Suicidal`).
