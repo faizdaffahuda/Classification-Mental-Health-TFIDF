@@ -11,13 +11,6 @@ Proyek klasifikasi teks status kesehatan mental (**Responsi Praktikum Matematika
   3. *Pembagian data* (`80%` *training* = 793 data, `20%` *testing* = 199 data dengan `stratify`) dan vektorisasi `TfidfVectorizer`.
   4. *Klasifikasi & evaluasi* menggunakan *Accuracy*, *Precision*, *Recall*, dan *F1-Score* (*weighted*).
 
-## Hasil Evaluasi Model
-| Metode | Accuracy | Precision | Recall | F1-Score |
-| :--- | :---: | :---: | :---: | :---: |
-| **Logistic Regression** | **0.6382** | **0.6436** | **0.6382** | **0.6403** |
-| **Random Forest (Gini)** | 0.6281 | 0.6317 | 0.6281 | 0.6262 |
-| **Decision Tree (Gini)** | 0.5176 | 0.5326 | 0.5176 | 0.5217 |
-
 **Ringkasan Analisis:** **Logistic Regression** mencatat performa terbaik pada data uji, diikuti oleh **Random Forest** yang lebih stabil dibanding **Decision Tree** tunggal pada fitur teks yang *sparse*. Kelas `Normal` cenderung lebih singkat dan lebih mudah dikenali, sementara kekeliruan terbanyak terjadi antara `Depression` dan `Suicidal`.
 
 ## Cara Menjalankan
